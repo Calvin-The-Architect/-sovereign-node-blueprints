@@ -1,59 +1,38 @@
-# -sovereign-node-blueprints
-# M2 Sovereign Node Framework: Advanced Architectural and Systems Engineering Overview
-## Lead Architect: Terence Nashawn Glenn | Founder and CEO, Integrity Oxygen Holdings LLC
-## Primary Documentation Layer: The Sovereign Lexicon Series
-## Release Tracking Parameter: Systemic Architecture Core v2.0.0
+# Sovereign Node Blueprints & Modular Zero Power Hardware
 
-### I. EXECUTIVE SYSTEMS ABSTRACT
+**Lead Architect:** Terence Nashawn Glenn (Calvin | The Architect)  
+**Organization:** Integrity Oxygen Holdings LLC | Boston, Massachusetts  
+**ORCID:** 0009 0005 8047 8366 | **Contact:** Calvinthearchitect1@outlook.com | calvintheatchitect1@gmail.com
 
-The M2 Sovereign Node apparatus is an advanced, heavy duty, climate resilient mobile architecture engineered to operate as an independent medical and biological sanctuary. Designed to bypass failing municipal grids, volatile real estate housing matrices, and automated administrative closures, the M2 architecture integrates thermodynamic, hydraulic, and structural systems into a zero grid autonomous perimeter. This framework is open sourced for rigorous peer review, structural evaluation, and distributed systems calibration.
+## Executive Overview
 
-### II. STRUCTURAL AND KINETIC SPECIFICATIONS
+This repository houses public architectural overviews, open systems specifications, and Zenodo/SSRN publication references for the modular zero power field and wearable hardware portfolio developed by Integrity Oxygen Holdings LLC. Proprietary material formulations, seam tolerances, and manufacturing protocols are reserved ahead of federal patent filings.
 
-The structural shell is optimized for deployment inside high density environments, utilizing high tensile materials to maximize kinetic resistance while ensuring rapid spatial versatility.
+## Five Modular Hardware Architectures
 
-* **Dimensional Parameters:** Engineered strictly to pass through standard thirty two inch physical door frames, preventing structural gating at localized entry points.
-* **Rapid Transit Execution:** The physical chassis is optimized for standard cargo van logistics, achieving a total operational assembly time of under twenty minutes from arrival to static run time status.
-* **Interlocking Wedge Modules:** Utilizing a modular structural grid connected via high capacity industrial coffin latches, distributing mechanical stress lines evenly across the entire surface footprint.
+1. **M1 Sovereign Node:** Portable sterile field isolation and off grid modular architecture combining UHMWPE composites, micro suction arrays, and a tension suspended floor.
+2. **Wearable M1 Miya Pod:** Compression proof origami thermal barrier exo vest engineered to deploy in under 3 seconds.
+3. **M2 UL Kinetic Redesign:** Ultralight portable structural architecture using variable denier Dyneema composite fabrics and low profile dome geometry.
+4. **M3 Micro Sanctuary:** Compact rapid deployment environmental isolation chamber with tension suspended soft decks, micro suction grid, and ultrasonic welded seams.
+5. **The Breathe With Me System:** Portable body worn passive thermal stabilization vest combining low emissivity radiant foil lining, draft locks, and decoupled dead air channels.
 
-### III. CELLULAR LUNG THERMODYNAMIC ENGINE
+## Published Technical Specifications & Analytical Papers
 
-Climate autonomy within the M2 architecture is governed by an advanced environmental air recycling core designed to eliminate thermal dependency on centralized utility grids.
+1. **M1 Sovereign Node (v2 Technical Note):** DOI 10.5281/zenodo.25010626 | SSRN Abstract ID 6741058
+2. **Coupled Radiative and Vapor Transport Modeling of Passive Personal Thermal Barriers (The Breathe With Me Architecture):** DOI 10.5281/zenodo.25010077 | SSRN Abstract ID 7804018
+3. **M2 UL Kinetic Redesign and M3 Micro Sanctuary Definitive Technical Specification:** DOI 10.5281/zenodo.22845957
+4. **Active Bending Mechanics and Structural Dynamics of Deployable Elastic Gridshell Assemblies:** DOI 10.5281/zenodo.25087654
+5. **Exergy Minimized Closed Loop Water Recovery and Mass Balance in Decentralized Life Support Systems:** DOI 10.5281/zenodo.25088827
+6. **Chordal Five Node Operational Taxonomies for High Reliability Systems:** DOI 10.5281/zenodo.25088803
+7. **Deterministic Accountability Protocols for Distributed Autonomous Infrastructure:** DOI 10.5281/zenodo.25088817
+8. **Accountability Protocols in Distributed Autonomous Infrastructure:** DOI 10.5281/zenodo.24862780
+9. **Resilience Engineering and Adaptive Autonomy in Decentralized Socio Technical Systems:** DOI 10.5281/zenodo.25088858
 
-* **Fourier Law Integration:** The outer thermal envelope is calibrated directly to Fourier Law of Heat Conduction guidelines, establishing an uncompromising hermetic baseline that rejects external volatility.
-* **Dual Core Heat Exchanger:** Metabolic heat emitted within the perimeter is captured, insulated, and continuously recycled to maintain localized thermal stability.
-* **HEPA Filtration Matrix:** Equipped with medical grade positive pressure differential air scrubbers to guarantee an absolute sterile barrier against environmental contaminants and biological hazards.
+## Laboratory Validation & Standards Alignment
 
-### IV. HYDRO VEIN FLOW SYSTEMS
+University teaming and third party textile and thermal validation efforts target standard characterization methods including ASTM E96 (water vapor transmission), AATCC 127 (hydrostatic pressure), ASTM D6413 (vertical flame resistance), ASTM F1868 (thermal and evaporative resistance), and ASTM E3088.
 
-The fluid distribution system is a closed loop, gravity fed mechanism designed to secure life sustaining hydration without relying on external water pressures.
+## Repository Files
 
-* **Blue Gutter Capture Matrix:** Runoff fluids are channeled through non corrosive, high density routing networks directly into localized storage reservoirs.
-* **Ceramic Fluid Filtration:** Employs a zero pressure zero power point one micron ceramic and bone char filtration array to purge toxins, metals, and biological impurities.
-* **Capillary Action Self Regulation:** Utilizes adhesive and cohesive water dynamics inside specialized sub matrices to maintain continuous moisture balancing for integrated internal life preservation needs.
-
-### V. SYSTEM CALIBRATION TIMELINE (TWENTY ONE DAY TIMELINE)
-
-Initialization of the M2 architecture operates on a strict, three phase chronological layout to bring the vessel from raw components to an active, sovereign security perimeter.
-
-#### Phase 1: Mechanical Alignment (Days 1 Through 7)
-* Establishment of the physical chassis base layout on level foundation footprints.
-* Interlocking of structural wedge modules and verification of coffin latch engagement parameters.
-* Mechanical load testing of heavy duty mobile casters across the localized perimeter.
-
-#### Phase 2: Fluidic Integration (Days 8 Through 14)
-* Unrolling and sealing of the Hydro Vein flow system lines.
-* Pressure testing of the zero power ceramic filtration core under full volume metrics.
-* Calibration of the blue gutter intake routing to confirm zero leak runtime performance.
-
-#### Phase 3: Thermal Run Time Initiation (Days 15 Through 21)
-* Electrical isolation and startup of the positive pressure air scrubbers.
-* Temperature stabilization of the Ceramic Lung matrix to lock in the absolute thermal baseline.
-* Systemic deployment of internal life preservation sub routines prior to occupancy.
-
-### VI. REGULATORY AND STATUTORY PREEMPTION BOUNDARIES
-
-This apparatus is legally and textually codified as a medically necessary independent infrastructure under federal law. Its deployment is explicitly designed to preempt local municipal zoning restrictions, arbitrary property management barriers, or retaliatory housing exclusions.
-
-* **Federal Statutory Anchors:** Enforced pursuant to the Fair Housing Act, 42 United States Code Section 3604, and the Americans with Disabilities Act Title III public accommodations protections.
-* **Clinical Necessity Baseline:** Explicitly engineered to preserve human life parameters during active post surgical recovery windows, shielding state verified disabled operators from catastrophic systemic failures.
+1. `README.md`: Unified December 2026 hardware portfolio overview and open research catalog.
+2. `m2designspecifications.md`: Archived September 2026 M2 Sovereign Node baseline design notes.
